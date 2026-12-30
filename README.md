@@ -31,7 +31,7 @@ This document is the organizational companion to the technology strategy thesis:
 | Repo | What it covers |
 |------|---------------|
 | [platform-engineering-thesis](https://github.com/brianpelow/platform-engineering-thesis) | Why platform engineering is the prerequisite for AI in regulated industries |
-| [orbit-platform](https://github.com/brianpelow/orbit-platform) | The technical implementation of attribution-first governance |
+| [image-governance-pipeline](https://github.com/brianpelow/image-governance-pipeline) | The technical implementation of attribution-first governance |
 | [cab-automation](https://github.com/brianpelow/cab-automation) | Automated change governance — the deployment gate in practice |
 | [fintech-platform-reference](https://github.com/brianpelow/fintech-platform-reference) | Reference architecture for regulated platform engineering |
 
